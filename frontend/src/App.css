@@ -1,0 +1,181 @@
+/* =========================
+   Global Styles
+========================= */
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #f7fff7, #e8f5e9);
+  font-family: "Poppins", Arial, sans-serif;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar {
+  border-radius: 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff !important;
+  letter-spacing: 0.5px;
+}
+
+.navbar .btn-light {
+  border-radius: 20px;
+  font-weight: 500;
+  padding: 6px 16px;
+}
+
+/* =========================
+   Plant Cards
+========================= */
+.card {
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.card img {
+  height: 180px;
+  object-fit: contain;
+  margin: 10px auto;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-body h5 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn-success {
+  background-color: #388e3c;
+  border-radius: 25px;
+  padding: 8px 18px;
+  border: none;
+  transition: background 0.2s;
+}
+
+.btn-success:hover {
+  background-color: #2e7d32;
+}
+
+.btn-danger {
+  border-radius: 50%;
+  padding: 5px 10px;
+}
+
+.btn-primary {
+  border-radius: 25px;
+  padding: 10px 20px;
+}
+
+/* =========================
+   Cart Page
+========================= */
+.cart-item {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+.cart-item input {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 3px;
+  width: 60px;
+}
+
+/* =========================
+   Checkout Page
+========================= */
+.text-center h2 {
+  color: #2e7d32;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.text-center p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* =========================
+   Utility Classes
+========================= */
+.container {
+  max-width: 1200px;
+}
+
+.mt-3 {
+  margin-top: 1rem !important;
+}
+
+
+/* Grid Fix */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.col-md-4 {
+  flex: 1 1 calc(33.333% - 20px);
+  max-width: calc(33.333% - 20px);
+}
+
+/* General button style */
+.brand-btn,
+.nav-btn,
+.checkout-btn {
+  background-color: #1c7c36;  /* Dark green */
+  color: white !important;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+}
+
+/* Hover effect */
+.brand-btn:hover,
+.nav-btn:hover,
+.checkout-btn:hover {
+  background-color: #145a27;  /* Even darker green */
+  transform: scale(1.05);
+  color: white !important;
+}
