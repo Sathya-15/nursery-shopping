@@ -31,6 +31,7 @@ export default function CartPage() {
               value={item.quantity}
               onChange={(e) => handleQuantityChange(item._id, parseInt(e.target.value) || 1)}
               style={{ width: 60 }}
+              min="1"
             />
             <button className="btn btn-danger btn-sm ms-2" onClick={() => handleRemove(item._id)}>
               X
