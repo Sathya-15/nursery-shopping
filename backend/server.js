@@ -8,7 +8,13 @@ connectDB();
 
 const app = express();
 app.use(express.json());
-app.use(cors({ origin: "http://localhost:3000" }));
+app.use(cors({ 
+  origin: [
+    "http://localhost:3000",
+    "https://nursery-shopping-ten.vercel.app"
+  ],
+  credentials: true
+}));
 
 // Routes
 app.use("/api/plants", require("./routes/plants"));
